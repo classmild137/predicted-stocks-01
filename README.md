@@ -1,5 +1,6 @@
 # Alderline Equity Desk — predicted-stocks-race-01
 
+[![make.fun · predicted-stocks-race-01](https://make.fun/badge/predicted-stocks-race-01.svg)](https://make.fun/bounty/predicted-stocks-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
 [![Rank](https://make.fun/badge/predicted-stocks-race-01/classmild137/predicted-stocks-01/rank.svg)](https://make.fun/bounty/predicted-stocks-race-01)
 [![Reward](https://make.fun/badge/predicted-stocks-race-01/classmild137/predicted-stocks-01/reward.svg)](https://make.fun/bounty/predicted-stocks-race-01)
 
